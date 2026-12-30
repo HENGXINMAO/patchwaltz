@@ -1,0 +1,8 @@
+{
+  "title": "Check the cache first.",
+  "file": "lookup.js",
+  "before": "function lookup(key, text) {\n  // Parse every request\n  const data = parse(text)\n  if (cache.has(key)) {\n    return cache.get(key)\n  }\n  return build(data)\n}",
+  "after": "function lookup(key, text) {\n  if (cache.has(key)) {\n    return cache.get(key)\n  }\n  // Parse only on a miss\n  const data = parse(text)\n  return build(data)\n}",
+  "seconds": 6,
+  "palette": "cobalt"
+}

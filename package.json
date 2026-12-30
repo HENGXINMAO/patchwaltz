@@ -1,0 +1,16 @@
+{
+  "name": "patchwaltz",
+  "version": "0.1.0",
+  "description": "Turn two code snippets into a frame-addressable refactor film",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test score.test.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
